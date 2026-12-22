@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerConnect - Jobs & Internships</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>CareerConnect</h2>
+            <div>
+                <button class="login">Login</button>
+                <button class="signup" onclick="showSignup()">Sign Up</button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Find Your Dream Career</h1>
+        <p>Discover jobs and internships that match your skills.</p>
+
+        <input type="text" id="search-input"
+               placeholder="Search jobs or location">
+
+        <button onclick="searchJobs()">Search</button>
+    </section>
+
+    <section id="signup-section" style="display:none; padding:40px; text-align:center;">
+        <h2>Create Your Account</h2>
+
+        <form id="signup-form">
+            <input type="text" id="signup-name" placeholder="Full Name" required>
+            <br><br>
+            <input type="email" id="signup-email" placeholder="Email Address" required>
+            <br><br>
+            <input type="password" id="signup-password" placeholder="Password (minimum 8 characters)" required>
+            <br><br>
+            <input type="text" id="signup-skills" placeholder="Your Skills">
+            <br><br>
+            <button type="submit">Create Account</button>
+        </form>
+
+        <p id="signup-message"></p>
+    </section>
+
+    <section id="login-section" style="display:none; padding:40px; text-align:center;">
+        <h2>Student Login</h2>
+
+        <form id="login-form">
+            <input type="email" id="login-email" placeholder="Email Address" required>
+            <br><br>
+            <input type="password" id="login-password" placeholder="Password" required>
+            <br><br>
+            <button type="submit">Login</button>
+        </form>
+
+        <p id="login-message"></p>
+    </section>
+
+    <section class="jobs">
+        <h2>Available Jobs & Internships</h2>
+        <div id="job-results"></div>
+    </section>
+
+    <footer>
+        <p>© 2026 CareerConnect. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

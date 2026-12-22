@@ -1,0 +1,353 @@
+/* GLOBAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f7fc;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: #172554;
+    color: white;
+    padding: 18px 7%;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.12);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+nav h2 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+/* BUTTONS */
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(37, 99, 235, 0.25);
+}
+
+nav button {
+    margin-left: 10px;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 105px 20px;
+    background: linear-gradient(135deg, #172554, #2563eb, #60a5fa);
+    color: white;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    margin-bottom: 18px;
+    font-weight: 750;
+}
+
+.hero p {
+    margin-bottom: 30px;
+    font-size: 19px;
+    color: #e0eaff;
+}
+
+.hero input {
+    width: 420px;
+    max-width: 75%;
+    padding: 15px 18px;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    outline: none;
+}
+
+.hero input:focus {
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.3);
+}
+
+/* JOB SECTION */
+.jobs {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.jobs h2 {
+    font-size: 30px;
+    margin-bottom: 35px;
+    color: #172554;
+}
+
+/* JOB CARDS */
+.job-card,
+.profile-card,
+.dashboard-card,
+.welcome-card {
+    background: white;
+    padding: 28px;
+    margin: 22px auto;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, 0.07);
+}
+
+.job-card {
+    max-width: 850px;
+    text-align: left;
+    border: 1px solid #e2e8f0;
+    transition: 0.3s ease;
+}
+
+.job-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(37, 99, 235, 0.12);
+}
+
+.job-card h3 {
+    color: #1e3a8a;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.job-card p {
+    margin: 7px 0;
+    color: #475569;
+    font-size: 16px;
+}
+
+.job-card button {
+    margin-top: 15px;
+}
+
+/* DASHBOARD */
+.dashboard-container {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 0 22px;
+}
+
+.welcome-card {
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+    color: white;
+    padding: 45px;
+}
+
+.welcome-card h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.profile-card,
+.dashboard-card {
+    padding: 32px;
+}
+
+.profile-card h2,
+.dashboard-card h2 {
+    color: #1e3a8a;
+    margin-bottom: 18px;
+    font-size: 24px;
+}
+
+.profile-card p,
+.dashboard-card p {
+    margin: 12px 0;
+    line-height: 1.7;
+    color: #475569;
+}
+
+.dashboard-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 650;
+}
+
+.dashboard-card a:hover {
+    text-decoration: underline;
+}
+
+/* INPUT FIELDS */
+input,
+textarea,
+select {
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* FOOTER */
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 24px;
+    margin-top: 45px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+    header {
+        padding: 16px 5%;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    nav h2 {
+        font-size: 22px;
+    }
+
+    nav button {
+        margin: 5px 3px;
+    }
+
+    .hero {
+        padding: 75px 18px;
+    }
+
+    .hero h1 {
+        font-size: 31px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero input {
+        width: 100%;
+        max-width: 100%;
+        margin-bottom: 12px;
+    }
+
+    .jobs {
+        padding: 40px 5%;
+    }
+
+    .jobs h2 {
+        font-size: 24px;
+    }
+
+    .job-card {
+        padding: 20px;
+    }
+
+    .welcome-card {
+        padding: 26px;
+    }
+
+    .welcome-card h1 {
+        font-size: 25px;
+    }
+
+    .profile-card,
+    .dashboard-card {
+        padding: 22px;
+    }
+}
+/* Admin Page Styling */
+#admin-login-section,
+#add-job-section {
+    max-width: 850px;
+    margin: 65px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+#add-job-section h1,
+#add-job-section h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #1e293b;
+}
+
+#job-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#job-form label {
+    display: block;
+    font-weight: 600;
+    color: #334155;
+    margin-top: 8px;
+}
+
+#job-form input,
+#job-form textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+#job-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#job-form input:focus,
+#job-form textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+#job-form button {
+    width: fit-content;
+    padding: 13px 28px;
+    margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+    #admin-login-section,
+    #add-job-section {
+        margin: 25px 15px;
+        padding: 22px;
+    }
+}

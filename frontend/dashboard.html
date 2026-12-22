@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard | CareerConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>CareerConnect</h2>
+            <button onclick="logout()">Logout</button>
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+        <section class="welcome-card">
+            <h1>Welcome, <span id="student-name">Student</span>!</h1>
+            <p>Welcome to your CareerConnect dashboard.</p>
+        </section>
+
+        <section class="profile-card">
+            <h2>My Profile</h2>
+            <p><strong>Name:</strong> <span id="profile-name">Loading...</span></p>
+            <p><strong>Email:</strong> <span id="profile-email">Loading...</span></p>
+            <p><strong>Skills:</strong> <span id="profile-skills">Loading...</span></p>
+        </section>
+
+        <section class="dashboard-card">
+            <h2>My Applications</h2>
+           <div id="applications-list"></div>
+        </section>
+
+        <section class="dashboard-card">
+            <h2>Explore Opportunities</h2>
+            <p>Discover jobs and internships that match your skills.</p>
+            <a href="index.html">Browse Jobs</a>
+        </section>
+    </main>
+
+    <script src="dashboard.js"></script>
+
+</body>
+</html>

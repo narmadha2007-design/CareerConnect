@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel | CareerConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>CareerConnect Admin</h2>
+            <a href="index.html">Back to Website</a>
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+
+        <!-- ADMIN LOGIN -->
+        <section class="dashboard-card" id="admin-login-section">
+            <h1>Admin Login</h1>
+
+            <form id="admin-login-form">
+                <label>Admin Username</label>
+                <input type="text" id="admin-username" required>
+
+                <label>Admin Password</label>
+                <input type="password" id="admin-password" required>
+
+                <button type="submit">Login</button>
+            </form>
+
+            <p id="admin-login-message"></p>
+        </section>
+
+        <!-- ADD JOB SECTION -->
+        <section class="dashboard-card" id="add-job-section" style="display: none;">
+            <h1>Add New Job</h1>
+
+            <form id="job-form">
+                <label>Job Title</label>
+                <input type="text" id="job-title" required>
+
+                <label>Company</label>
+                <input type="text" id="job-company" required>
+
+                <label>Location</label>
+                <input type="text" id="job-location" required>
+
+                <label>Description</label>
+                <textarea id="job-description" required></textarea>
+
+                <label>Salary</label>
+                <input type="text" id="job-salary">
+
+                <button type="submit">Add Job</button>
+            </form>
+
+            <p id="job-message"></p>
+
+            <button type="button" id="admin-logout">Logout</button>
+        </section>
+
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+</html>
